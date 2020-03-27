@@ -4,9 +4,12 @@ Welcome to the BOTanist wiki!
 * météo
 * phase de la lune
 * almanach du moment
-* gestion des cultures : ajouter/supprimer un plan
+* gestion des cultures
+  * ajouter/supprimer un plan
+  * indiquer la fréquence d'arrosage
 * journal[log] de culture
 * suggestions : arrosage, ... à partir des logs
+* export pdf
 
 ## Template comportement
 
